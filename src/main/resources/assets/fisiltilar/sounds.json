@@ -1,0 +1,9 @@
+{
+  "fake_steps":  { "sounds": ["fisiltilar:steps1", "fisiltilar:steps2"] },
+  "door_creak":  { "sounds": ["fisiltilar:door1", "fisiltilar:door2"] },
+  "breath":      { "sounds": ["fisiltilar:breath1", "fisiltilar:breath2"] },
+  "whisper":     { "sounds": ["fisiltilar:whisper1", "fisiltilar:whisper2", "fisiltilar:whisper3"] },
+  "knock":       { "sounds": ["fisiltilar:knock1"] },
+  "heartbeat":   { "sounds": ["fisiltilar:heartbeat1"] },
+  "scream":      { "sounds": ["fisiltilar:scream1", "fisiltilar:scream2"] }
+}
